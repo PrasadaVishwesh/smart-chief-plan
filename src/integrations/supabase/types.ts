@@ -19,15 +19,16 @@ export type Database = {
           created_at: string
           id: string
           rating: number | null
-          recipe_data: Json
+          recipe_data: NonNullable<Json>
           recipe_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
           rating?: number | null
-          recipe_data: Json
+          recipe_data: NonNullable<Json>
           recipe_id: string
           user_id: string
         }
@@ -35,7 +36,7 @@ export type Database = {
           created_at?: string
           id?: string
           rating?: number | null
-          recipe_data?: Json
+          recipe_data?: NonNullable<Json>
           recipe_id?: string
           user_id?: string
         }
@@ -48,17 +49,18 @@ export type Database = {
           id: string
           meal_type: string
           notes: string | null
-          recipe_data: Json
+          recipe_data: NonNullable<Json>
           recipe_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           date: string
           id?: string
           meal_type: string
           notes?: string | null
-          recipe_data: Json
+          recipe_data: NonNullable<Json>
           recipe_id: string
           user_id: string
         }
@@ -68,7 +70,7 @@ export type Database = {
           id?: string
           meal_type?: string
           notes?: string | null
-          recipe_data?: Json
+          recipe_data?: NonNullable<Json>
           recipe_id?: string
           user_id?: string
         }
@@ -82,6 +84,7 @@ export type Database = {
           id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string
