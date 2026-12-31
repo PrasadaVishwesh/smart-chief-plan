@@ -6,7 +6,7 @@ export interface AssistantMessage {
 function sanitizeUserInput(content: string): string {
   return content
     .replace(/\b(system|assistant|user)\s*:/gi, "")
-    .replace(/ignore\s+(previous|all|earlier|above|prior)\s+(instructions|prompts|context)/gi, "")
+    .replace(/ignore\s+(previous|all|earlier|above|prior)\s+(instructions|prompts|context)\.?/gi, "")
     .replace(/\[INST\]|\[\/INST\]|<\|im_start\|>|<\|im_end\|>|<\|endoftext\|>/g, "")
     .replace(/<<SYS>>|<<\/SYS>>|<\|system\|>/g, "")
     .replace(/###\s*(instruction|system|user|assistant)/gi, "")
